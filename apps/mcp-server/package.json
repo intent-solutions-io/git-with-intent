@@ -12,12 +12,12 @@
   },
   "dependencies": {
     "@gwi/core": "*",
-    "hono": "^4.13.8",
+    "hono": "^4.13.27",
     "zod": "^3.23.8"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.4.0"
   }
 }
